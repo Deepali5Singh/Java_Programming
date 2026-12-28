@@ -12,7 +12,7 @@ list.add(3,8);
 //Print the array list 
 
 System.out.println(list);
-
+// update the element present in the index of array List
 list.set(2, 10);
 System.out.println(list);
     }
